@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F2EB"/>
+      <stop offset="100%" stop-color="#8D8476" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="#F5F2EB"/>
+  <rect width="600" height="800" fill="url(#mbg)"/>
+  <path d="M-20 120 C 120 170, 220 70, 360 190 S 510 340, 620 290" stroke="#CFC7B8" stroke-width="14" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-10 132 C 130 180, 230 82, 365 202 S 520 350, 625 302" stroke="#8D8476" stroke-width="3" fill="none" opacity="0.65"/>
+  <path d="M40 780 C 150 610, 290 560, 390 420 S 520 180, 610 90" stroke="#CFC7B8" stroke-width="10" fill="none" opacity="0.28"/>
+  <path d="M55 790 C 160 615, 295 568, 395 426 S 525 186, 615 95" stroke="#8D8476" stroke-width="2.5" fill="none" opacity="0.72"/>
+  <path d="M120 -10 C 190 190, 140 380, 290 520 S 460 700, 490 820" stroke="#8D8476" stroke-width="1.8" fill="none" opacity="0.5"/>
+  <path d="M48 785 C 158 612, 292 565, 392 422 S 522 182, 612 92" stroke="#C9A24A" stroke-width="1.6" fill="none" opacity="0.78"/>
+  <path d="M-15 128 C 125 176, 225 76, 362 196" stroke="#EBD38A" stroke-width="1.2" fill="none" opacity="0.65"/>
+  <rect width="600" height="800" fill="url(#gloss)"/>
+  <line x1="598" y1="0" x2="598" y2="800" stroke="#C9A24A" stroke-width="3" opacity="0.85"/>
+</svg>
